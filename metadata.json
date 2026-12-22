@@ -1,0 +1,6 @@
+{
+  "name": "Sambal Gurih Enyoy",
+  "description": "Website responsif Sambal Gurih Enyoy dengan konsep Sambal + Resep + Literasi. Pedas yang bisa dipahami sebelum dibeli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
